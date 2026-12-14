@@ -1,9 +1,8 @@
- 
+
 
 def add(a, b):
     return a + b
 
-# from calculator import add, subtract, multiply, divide
 def subtract(a, b):
     return a - b
 
@@ -19,8 +18,8 @@ def main():
     print("Select operation: 1. Add  2. Subtract  3. Multiply  4. Divide")
     choice = input("Enter choice (1/2/3/4): ")
     
-    num1 = float(input("Enter first number: "))
-    num2 = float(input("Enter second number: "))
+    num1 = float(input("Enter first numbers: "))
+    num2 = float(input("Enter second numbers: "))
 
     if choice == '1':
         print(f"Result: {add(num1, num2)}")

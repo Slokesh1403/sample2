@@ -10,7 +10,7 @@ def get_connection():
 def get_chat_response(prompt):
     client = get_connection()
     interaction = client.interactions.create(
-        model="gemini-3.6-flash",
+        model="gemini-3.6-flash"      ,
         input=prompt
     )
     print(interaction.output_text)
@@ -19,7 +19,7 @@ def main():
     print("=" * 50)
     print("Welcome to the Gemini API Chatbot!")
     print("-" * 50)
-
+   
     while True:
         prompt = input("Gemini: ")
         get_chat_response(prompt)
